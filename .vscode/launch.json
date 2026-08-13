@@ -1,0 +1,38 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "WL-A STM32Cube: Launch ST-Link GDB Server",
+            "serverSerialNumber": "004100293756501520303658",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "Build Debug_TRANSMITTER",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug_TRANSMITTER/nucleo_singleCore_subghz.elf"
+                }
+            ]
+        },
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "WL-B STM32Cube: Launch ST-Link GDB Server",
+            "serverSerialNumber": "003B00205553500920393256",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "Build Debug_RECEIVER",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug_RECEIVER/nucleo_singleCore_subghz.elf"
+                }
+            ]
+        }
+    ]
+}
