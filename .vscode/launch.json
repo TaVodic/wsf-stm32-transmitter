@@ -11,26 +11,10 @@
             "serverSerialNumber": "004100293756501520303658",
             "origin": "snippet",
             "cwd": "${workspaceFolder}",
-            "preLaunchTask": "Build Debug_TRANSMITTER",
             "runEntry": "main",
             "imagesAndSymbols": [
                 {
-                    "imageFileName": "${workspaceFolder}/build/Debug_TRANSMITTER/nucleo_singleCore_subghz.elf"
-                }
-            ]
-        },
-        {
-            "type": "stlinkgdbtarget",
-            "request": "launch",
-            "name": "WL-B STM32Cube: Launch ST-Link GDB Server",
-            "serverSerialNumber": "003B00205553500920393256",
-            "origin": "snippet",
-            "cwd": "${workspaceFolder}",
-            "preLaunchTask": "Build Debug_RECEIVER",
-            "runEntry": "main",
-            "imagesAndSymbols": [
-                {
-                    "imageFileName": "${workspaceFolder}/build/Debug_RECEIVER/nucleo_singleCore_subghz.elf"
+                    "imageFileName": "${workspaceFolder}/build/Debug_TRANSMITTER/wsf-stm32-transmitter.elf"
                 }
             ]
         }
