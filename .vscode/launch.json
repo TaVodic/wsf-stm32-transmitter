@@ -11,6 +11,7 @@
             "serverSerialNumber": "004100293756501520303658",
             "origin": "snippet",
             "cwd": "${workspaceFolder}",
+            "preLaunchTask": "Build Debug_TRANSMITTER",
             "runEntry": "main",
             "imagesAndSymbols": [
                 {

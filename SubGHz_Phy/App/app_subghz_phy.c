@@ -84,31 +84,6 @@ void MX_SubGHz_Phy_Process(void)
 {
   /* USER CODE BEGIN MX_SubGHz_Phy_Process_1 */
 
-#if (NODE == TRANSMITTER)
-#define FIXTURE_N PAYLOAD_LEN
-  static uint8_t fixtures_val[FIXTURE_N];
-
-  for (uint8_t i = 0; i < sizeof(fixtures_val); i++)
-  {
-    fixtures_val[i] = i;
-  }
-
-  printf("Sending: ");
-  for (uint8_t i = 0; i < sizeof(fixtures_val); i++)
-  {
-    printf("%d", fixtures_val[i]);
-  }
-  printf("\r\n");
-
-  HAL_GPIO_WritePin(LED1_GPIO_Port, LED1_Pin, GPIO_PIN_SET);  
-  Transmitt(fixtures_val);
-  HAL_GPIO_WritePin(LED1_GPIO_Port, LED1_Pin, GPIO_PIN_RESET);
-  HAL_Delay(50);
-#elif (NODE == RECEIVER)
-#else
-#error "Invalid NODE configuration!"
-#endif
-
   /* USER CODE END MX_SubGHz_Phy_Process_1 */
   /* USER CODE BEGIN MX_SubGHz_Phy_Process_OS */
 
